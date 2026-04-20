@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chậu Cây Tương Tác</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Mây và Mặt trời tương tác -->
+        <div class="sky-weather" id="skyWeather">
+            <div class="sun" id="sun"></div>
+            <div class="weather-cloud" id="cloudMain"></div>
+        </div>
+
+        <!-- Các bông hoa -->
+        <!-- Hoa giữa -->
+        <div class="flower-wrapper flower-main" id="flowerMain">
+            <div class="petals"></div>
+            <div class="flower-center"></div>
+        </div>
+        <!-- Hoa trái -->
+        <div class="flower-wrapper flower-side flower-left" id="flowerLeft">
+            <div class="petals"></div>
+            <div class="flower-center" style="background: radial-gradient(circle at 30% 30%, #fff176, #fb8c00, #bf360c);"></div>
+        </div>
+        <!-- Hoa phải -->
+        <div class="flower-wrapper flower-side flower-right" id="flowerRight">
+            <div class="petals"></div>
+            <div class="flower-center" style="background: radial-gradient(circle at 30% 30%, #fff176, #fb8c00, #bf360c);"></div>
+        </div>
+
+        <!-- Cây -->
+        <div class="stem-container">
+            <div class="stem" id="stem"></div>
+            <div class="branch-left"></div>
+            <div class="branch-right"></div>
+            <div class="leaf leaf-left" id="leafLeft" style="--rot: -25deg;"></div>
+            <div class="leaf leaf-right" id="leafRight" style="--rot: 25deg;"></div>
+        </div>
+
+        <!-- Hạt giống -->
+        <div class="seed" id="seed"></div>
+
+        <!-- Chậu cây chân thực -->
+        <div class="pot-container" id="pot">
+            <div class="pot-lip">
+                <div class="pot-soil"></div>
+            </div>
+            <div class="pot-body"></div>
+        </div>
+
+        <!-- Modal hiển thị -->
+        <div class="image-display" id="imageDisplay">
+            <button class="close-btn" onclick="closeImage()">✖</button>
+            <img src="images/8724a386b3f232ac6be3.jpg" alt="Hoa đẹp">
+            <p>Bông hoa này dành tặng cho bạn! 🌸</p>
+            <a href="https://www.facebook.com/loan.duong.705941/about?locale=vi_VN" target="_blank">Khám phá điều bất ngờ</a>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
